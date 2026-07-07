@@ -17,7 +17,6 @@ I am a Computer Science & Engineering student driven by data, intelligent system
 | :--- | :--- |
 | **AI / Machine Learning** | Python, NumPy, Pandas, TensorFlow, Keras, PyTorch, Scikit-Learn |
 | **Software & Systems** | C/C++, Git & GitHub |
-| **Cloud & Infrastructure** | AWS (EC2, S3, IAM, CloudFront), Multithreading & Parallel Computing |
 
 ---
 
@@ -29,16 +28,6 @@ I am a Computer Science & Engineering student driven by data, intelligent system
 
 ---
 
-### 📊 GitHub Stats & Achievements
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=RahulJena-tech&show_icons=true&theme=tokyonight" alt="Rahul's GitHub Stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RahulJena-tech&theme=tokyonight" alt="Rahul's GitHub Streak" height="180"/>
-</p>
-
-*✨ Fun Fact: I enjoy exploring modular 3D modeling using recycled materials when I'm not tweaking hyperparameters.*
-
----
 
 ### 📫 Let's Connect!
 * **LinkedIn:** [linkedin.com/in/imrahuljena](https://linkedin.com/in/imrahuljena/)
