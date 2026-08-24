@@ -16,7 +16,7 @@ I am a Computer Science & Engineering student driven by data, intelligent system
 | Domain | Technologies |
 | :--- | :--- |
 | **AI / Machine Learning** | Python, NumPy, Pandas, TensorFlow, Keras, PyTorch, Scikit-Learn |
-| **Software & Systems** | C/C++, Git & GitHub |
+| **Software & Systems** | C++, Git & GitHub |
 
 ---
 
